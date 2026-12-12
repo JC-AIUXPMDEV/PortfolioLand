@@ -88,10 +88,11 @@ function Work() {
             <p className="project-description">{project.description}</p>
             {!project.wip && (
               <Link
-                to="/contact"
+                to={`/work/${project.slug}`}
                 className="project-link"
               >
-                Project details coming soon. Contact me for more details.
+                View Project
+                <span className="project-link-arrow" aria-hidden="true">→</span>
               </Link>
             )}
           </article>
